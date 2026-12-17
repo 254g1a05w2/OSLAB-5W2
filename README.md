@@ -13,7 +13,7 @@ date
 '''
 
 # Output:
-![Date](/workspaces/OSLAB-5W2/date.png)
+![Date]("C:\Users\noorulla\Pictures\Screenshots\date.png")
 
 ```bash
 # 2. Display date only
