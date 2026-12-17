@@ -13,14 +13,14 @@ date
 '''
 
 # Output:
-![Date]("C:\Users\noorulla\Pictures\Screenshots\date.png")
+![Date](WEEK1/EXP-1A/images/date.png)
 
 ```bash
 # 2. Display date only
 date +%D
 '''
 # Output:
-![Date](/workspaces/OSLAB-5W2/WEEK1/EXP-1A/images/dateD.png)
+![Date](WEEK1/EXP-1A/images/date.png)
 
 ```bash
 # 3. Display time only
