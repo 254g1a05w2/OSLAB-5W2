@@ -62,7 +62,7 @@ gcc cp.c -o cp
 
 ### Output
 
-![cp](WEEK1/EXP-1B/images/cp.png)
+![cp](images/cp.png)
 
 ## 2. LS COMMAND
 
@@ -106,7 +106,7 @@ gcc ls.c -o ls
 ```
 
 ### Output
-![ls](WEEK1/EXP-1B/images/ls.png)
+![ls](images/ls.png)
 
 ## 3. GREP COMMAND
 
@@ -158,7 +158,7 @@ gcc grep.c -o grep
 ```
 
 ### Output
-![grep](WEEK1/EXP-1B/images/grep.png)
+![grep](images/grep.png)
 
 ## 4. TOUCH COMMAND
 
@@ -199,7 +199,7 @@ gcc touch.c -o touch
 ```
 
 ### Output
-![touch](WEEK1/EXP-1B/images/touch.png)
+![touch](images/touch.png)
 
 ## 5. CAT COMMAND
 
@@ -246,7 +246,7 @@ gcc cat.c -o cat
 ```
 
 ### Output
-![cat](WEEK1/EXP-1B/images/cat.png)
+![cat](images/cat.png)
 
 ## RESULT
 
