@@ -1,4 +1,4 @@
-# OSLAB-5W2
+ # OSLAB-5W2
 It is an operating system lab
 # Experiment 1(a): Practicing Basic UNIX Commands
 
@@ -20,7 +20,7 @@ date
 date +%D
 ```
 # Output:
-![Date](WEEK1/EXP-1A/images/date.png)
+![Date](WEEK1/EXP-1A/images/dateD.png)
 
 ```bash
 # 3. Display time only
@@ -248,7 +248,7 @@ cat > file1
 ```
 
 # Output:
-![Create File](WEEK1/cat%20filename.png)
+![Create File](WEEK1/EXP-1A/images/cat%20filename.png)
 
 ```bash
 # 31. Display file contents
@@ -256,7 +256,7 @@ cat file1
 ```
 
 # Output:
-![Display File](WEEK1/cat%20display.png)
+![Display File](WEEK1/EXP-1A/images/cat%20display.png)
 
 ```bash
 # 32. Append contents to a file
@@ -264,7 +264,7 @@ cat >> file1
 ```
 
 # Output:
-![Append File](WEEK1/cat%20append.png)
+![Append File](WEEK1/EXP-1A/images/cat%20append.png)
 
 ```bash
 # 33. Copy a file
@@ -341,7 +341,7 @@ wc file1
 chmod 740 file1
 ```
 # Output:
-![All File](WEEK1/EXP-1B/filecommands.png)
+![All File](WEEK1/EXP-1A/images/filecommands.png)
 
 ## Result
 Thus, the basic UNIX commands were practiced and their outputs were verified successfully.
